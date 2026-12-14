@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: #fff;
+}
+
+.parent{
+  display: flex;
+  flex-wrap: wrap;
+  gap:20px;
+}
+
+.card{
+  width:300px;
+  /* height:350px; */
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.top {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero img{
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.card .hero h1{
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.card .hero p{
+  font-weight: 400;
+  color: dimgray;
+}
+
+.card .hero .tags{
+  display: flex;
+  gap:10px;
+  margin: 10px 0 0 0;
+}
+
+.card .hero .tags span{
+  /* display: flex; */
+  /* flex-direction: row; */
+  /* flex-wrap: wrap; */
+  font-size: 12px;
+  color: #fff;
+  padding: 3px 8px;
+  background-color: rgb(135, 69, 135);
+  border-radius: 20px;
+}
+
+.card .stat{
+  display: flex;
+  margin-top: 20px;
+  justify-content: space-between;
+}
+
+.card .stat .stat-value{
+  display: flex;
+  gap:5px;
+  padding:0 10px;
+  font-weight: 600;
+  border-right: 1px solid black;
+}
+
+.card .stat .stat-value:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.card .stat .stat-value:first-child{
+  padding-left: 0;
+}
+
+.card .stat .stat-value span{
+  font-weight: 400;
+  font-size: 14px;
+  color: dimgray;
+}
+
+.card .bottom{
+  display: flex;
+  margin: 30px 0 0 0;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card .bottom button{
+  font-size: 20px;
+  padding: 15px 40px;
+  border-radius: 30px;
+}
+
+.card .bottom #icon{
+  background-color: black;
+  color:white;
+  padding:10px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
